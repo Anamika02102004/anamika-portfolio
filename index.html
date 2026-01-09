@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anamika PK | Portfolio</title>
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Scroll Title -->
+  <div id="scroll-title">Anamika's Portfolio</div>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav>
+    <a href="#home" class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#work">Projects</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact">Contact</a>
+    <a href="images/Anamika PK_Resume.pdf" class="resume-btn" download>
+      Download Resume
+    </a>
+  </nav>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section id="home" class="hero">
+    <div>
+      <h1>Anamika PK</h1>
+      <p>Python Developer <span>|</span> IoT & Embedded Systems Enthusiast</p>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT SECTION ================= -->
+  <section id="about">
+    <div class="about-container">
+      <h1>About Me</h1>
+
+      <p>
+        I am an Electronics and Communication Engineering student with a strong
+        interest in Python development and problem solving. I enjoy building
+        practical projects and continuously improving my technical skills. I am
+        eager to apply my knowledge in real-world environments and learn from
+        industry professionals.
+      </p>
+
+      <ul class="about-points">
+        <li>Strong problem-solving and Python fundamentals</li>
+        <li>Hands-on experience in Embedded Systems & IoT</li>
+        <li>Quick learner with a passion for emerging technologies</li>
+      </ul>
+
+      <div class="education-box">
+        <div class="edu-card">
+          <h3>Degree</h3>
+          <p>B.Tech – Electronics & Communication Engineering</p>
+        </div>
+
+        <div class="edu-card">
+          <h3>CGPA</h3>
+          <p>7.31 / 10</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS & CERTIFICATIONS ================= -->
+  <section id="work">
+    <h2>Projects</h2>
+
+    <div class="projects-container">
+      <!-- Project 1 -->
+      <div class="project-card">
+        <div class="project-content">
+          <h3>Social Distance Detector</h3>
+          <p>
+            Arduino-based system using ultrasonic sensors to detect unsafe
+            distance between individuals and trigger alerts for social safety.
+          </p>
+          <div class="tech-badges">
+            <span>Arduino</span>
+            <span>IoT</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card">
+        <div class="project-content">
+          <h3>Automatic Greeting System</h3>
+          <p>
+            ESP-based embedded system that detects motion and greets users using
+            voice output with IoT integration.
+          </p>
+          <div class="tech-badges">
+            <span>Embedded</span>
+            <span>IoT</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card">
+        <div class="project-content">
+          <h3>Home Automation</h3>
+          <p>
+            Arduino-based home automation system to control appliances remotely,
+            improving energy efficiency and user convenience.
+          </p>
+          <div class="tech-badges">
+            <span>Embedded</span>
+            <span>Automation</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Certifications -->
+    <h2 id="certifications" class="cert-heading">Certifications</h2>
+
+    <div class="certifications-container">
+      <div class="cert-card">
+        <div class="cert-content">
+          <h3>MERN Stack</h3>
+          <p>Edunet Foundations</p>
+          <a href="images/mern-cer.jpg" target="_blank">View Certificate</a>
+        </div>
+      </div>
+
+      <div class="cert-card">
+        <div class="cert-content">
+          <h3>IoT</h3>
+          <p>Grape Genix</p>
+          <a href="images/iot-certi.jpg" target="_blank">View Certificate</a>
+        </div>
+      </div>
+
+      <div class="cert-card">
+        <div class="cert-content">
+          <h3>Embedded Systems</h3>
+          <p>Thinkfotech</p>
+          <a href="images/embed-certi.PDF" target="_blank">View Certificate</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT SECTION ================= -->
+  <section id="contact" class="contact-page">
+    <div class="contact-container">
+      <h1>Contact Me</h1>
+      <p>Email: pkanamika490@gmail.com</p>
+      <p>Phone: +91 7994787733</p>
+      <p>Open to Internships & Full-time Opportunities</p>
+
+      <div class="social-icons">
+        <a href="https://github.com/Anamika02102004" target="_blank">
+          <i class="fab fa-github"></i>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/anamika-p-k-a77136289/"
+          target="_blank"
+        >
+          <i class="fab fa-linkedin"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    &copy; 2025 Anamika PK | All Rights Reserved
+  </footer>
+
+  <!-- ================= JS ================= -->
+  <script src="script.js"></script>
+
+  <!-- Scroll Title Script -->
+  <script>
+    const scrollTitle = document.getElementById("scroll-title");
+
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 100) {
+        scrollTitle.classList.add("show");
+      } else {
+        scrollTitle.classList.remove("show");
+      }
+    });
+  </script>
+
+</body>
+</html>
